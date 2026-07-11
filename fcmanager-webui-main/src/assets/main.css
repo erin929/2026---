@@ -1,0 +1,26 @@
+@import './base.css';
+
+#app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: inherit;
+  transition: color var(--app-transition), border-color var(--app-transition), background-color var(--app-transition), box-shadow var(--app-transition), transform var(--app-transition);
+}
+
+button,
+input,
+textarea {
+  outline: none;
+}
+
+::selection {
+  background: rgba(75, 179, 253, 0.26);
+  color: #f7fbff;
+}
